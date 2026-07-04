@@ -1,4 +1,4 @@
-# Realizando a Primeira Postagem com o uso do Streamlit:
+# Desenvolvimento-de-Aplicações-Web-com-Streamlit:
 
 ## O que foi feito:
 Este projeto foi desenvolvido com o objetivo de demonstrar como realizar a primeira publicação de uma aplicação desenvolvida em Streamlit, permitindo disponibilizar projetos Python na web de forma simples e rápida.
